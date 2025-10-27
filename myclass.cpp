@@ -5,7 +5,7 @@ MyClass::MyClass() {
 
 MyClass::MyClass(int x_) { 
   x = x_;
-  cout << "Has been created"<<std::endl;
+  cout << "Has been created again"<<std::endl;
 }
 
 int MyClass::getX() { 
